@@ -7,6 +7,8 @@ Login with GitHubでOK
 ## Add Projectsでetrobocon2019を追加
 **Add Projects**を開く。
 
+**左上のユーザ表示が自分のアカウントになっていることを確認！**（僕の場合はkorosuke613です。）
+
 <img width="1680" alt="スクリーンショット 2019-06-01 22 50 44" src="https://user-images.githubusercontent.com/20027695/58749504-21606c80-84c2-11e9-8a8b-a03335bee2b3.png">
 
 **etrobocon2019**の右の、**Set Up Project**をクリックする。
