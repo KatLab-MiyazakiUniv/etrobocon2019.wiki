@@ -1,0 +1,28 @@
+まず以下のサイトからプラグインをインストール．
+
+https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools
+
+インストール方法は↓の画像を参照．
+
+<img width="1440" alt="スクリーンショット 2019-06-05 0 48 52" src="https://user-images.githubusercontent.com/19218690/58894180-79021080-872c-11e9-8332-8e36db6826f1.png">
+
+~~Dropboxからclang-formatファイルをダウンロード．（Slackチャンネルにclang-formatファイルがあるDropboxのURLはあります）~~
+
+VSCodeで`settings.json`を開き，以下を追加．
+
+```json
+// ワークスペース内の.clang-formatファイルを探してそのスタイルを適用する．存在しない場合，C_Cpp.clang_format_fallbackStyleの設定が適用される．
+"C_Cpp.clang_format_style": "file",
+// 保存時に自動整形
+"editor.formatOnSave": true
+```
+
+これで保存時に自動整形してくれるはずです．（<kbd>Command</kbd> + <kbd>s</kbd>で保存）
+
+整形しない場合は，VSCodeを再起動してください．
+
+---
+### 参考資料
+https://code.visualstudio.com/docs/languages/cpp
+
+https://fastapple.hatenablog.com/entry/vscode/clang-format
