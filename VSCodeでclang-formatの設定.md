@@ -23,8 +23,6 @@ VSCodeで`settings.json`を開き，以下を追加．
 
 この設定は，プロジェクト内の.clang-formatファイルにしたがって整形します．
 
-後日（要相談）プロジェクト内に.clang-formatファイルを追加します．
-
 ---
 ### 参考資料
 https://code.visualstudio.com/docs/languages/cpp
