@@ -30,3 +30,5 @@ VSCodeで`settings.json`を開き，以下を追加．
 https://code.visualstudio.com/docs/languages/cpp
 
 https://fastapple.hatenablog.com/entry/vscode/clang-format
+
+https://qiita.com/maron8676/items/017cd830ab0c5fb8bcac
