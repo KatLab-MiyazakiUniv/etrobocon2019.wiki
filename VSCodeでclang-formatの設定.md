@@ -12,7 +12,7 @@ VSCodeで`settings.json`を開き，以下を追加．
 
 ```json
 // ワークスペース内の.clang-formatファイルを探してそのスタイルを適用する．存在しない場合，C_Cpp.clang_format_fallbackStyleの設定が適用される．
-"C_Cpp.clang_format_style": "file",
+"C_Cpp.clang_format_style": "${workspaceFolder}/.vscode/.clang-format",
 // 保存時に自動整形
 "editor.formatOnSave": true,
 // エディタで区切りを入力後に自動でフォーマットをするかどうか
