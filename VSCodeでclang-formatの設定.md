@@ -27,8 +27,8 @@ VSCodeで`settings.json`を開き，以下を追加．
 
 ---
 ### 参考資料
-https://code.visualstudio.com/docs/languages/cpp
+[C/C++ for Visual Studio Code (Preview)](https://code.visualstudio.com/docs/languages/cpp)
 
-https://fastapple.hatenablog.com/entry/vscode/clang-format
+[vscodeのC++用コード整形設定(clang-formatの設定)](https://fastapple.hatenablog.com/entry/vscode/clang-format)
 
-https://qiita.com/maron8676/items/017cd830ab0c5fb8bcac
+[VisualStudioCodeに自動整形機能があった](https://qiita.com/maron8676/items/017cd830ab0c5fb8bcac)
